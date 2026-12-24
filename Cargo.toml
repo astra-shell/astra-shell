@@ -14,7 +14,7 @@ libc = "0.2"
 crossterm = "0.29"
 rustyline = "19"
 
-git2 = "0.21"
+git2 = "0.22"
 
 serde = { version = "1", features = ["derive"] }
 toml = "1.1"
